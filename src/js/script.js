@@ -18,7 +18,7 @@ const confetti = document.querySelector(".confetti");
 const letter = document.createElement("div");
 
 const letterHead = document.createElement("p");
-letterHead.textContent = "Dear Umanga,";
+letterHead.textContent = "Dear Jess,";
 
 const letterBody = document.createElement("p");
 letterBody.textContent = "Would you like to";
